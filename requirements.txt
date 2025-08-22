@@ -1,0 +1,7 @@
+pandas
+numpy
+ta-lib
+python-dotenv
+requests
+websockets
+coloredlogs
